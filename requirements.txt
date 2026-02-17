@@ -1,0 +1,12 @@
+pydantic
+pytest
+faiss-cpu
+numpy
+pypdf
+openai
+python-dotenv
+tiktoken
+
+fastapi
+uvicorn
+redis
